@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\gitTest\\githubTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{478DAD32-2199-4619-838B-7526230F182D}|githubTest\\githubTest.vcxproj|E:\\gitTest\\githubTest\\githubTest\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{478DAD32-2199-4619-838B-7526230F182D}|githubTest\\githubTest.vcxproj|solutionrelative:githubTest\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.cpp",
+              "DocumentMoniker": "E:\\gitTest\\githubTest\\githubTest\\test.cpp",
+              "RelativeDocumentMoniker": "githubTest\\test.cpp",
+              "ToolTip": "E:\\gitTest\\githubTest\\githubTest\\test.cpp",
+              "RelativeToolTip": "githubTest\\test.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-02T08:36:49.586Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
