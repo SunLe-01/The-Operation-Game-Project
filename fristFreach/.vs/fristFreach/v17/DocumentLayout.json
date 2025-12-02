@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\gitTest\\fristFreach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F5E258C-2640-4602-927F-201A2A2F331A}|fristFreach\\fristFreach.vcxproj|E:\\gitTest\\fristFreach\\fristFreach\\ff.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6F5E258C-2640-4602-927F-201A2A2F331A}|fristFreach\\fristFreach.vcxproj|solutionrelative:fristFreach\\ff.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ff.cpp",
+              "DocumentMoniker": "E:\\gitTest\\fristFreach\\fristFreach\\ff.cpp",
+              "RelativeDocumentMoniker": "fristFreach\\ff.cpp",
+              "ToolTip": "E:\\gitTest\\fristFreach\\fristFreach\\ff.cpp",
+              "RelativeToolTip": "fristFreach\\ff.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-02T08:47:05.96Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
